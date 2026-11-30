@@ -1,0 +1,21 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Carpeta de trabajo que el notebook regenera desde datos/invoices.zip
+# (ENTRADA, DATOS_TMP, SALIDA, ARCHIVO y checkpoints)
+invoices/
+
+# Fuente del notebook (se genera el .ipynb a partir de él)
+notebooks/*.py
+
+# Material de estudio personal (no se sube)
+estudio/
